@@ -1262,7 +1262,8 @@ int LoadGame(short save_num)
     SongLevelNum = Level;
     if (gs.Ambient)
         StartAmbientSound();
-    FX_SetVolume(gs.SoundVolume);
+    if (FxInitialized)
+        FX_SetVolume(gs.SoundVolume);
     SetSongVolume(gs.MusicVolume);
 
     TRAVERSE_CONNECT(i)

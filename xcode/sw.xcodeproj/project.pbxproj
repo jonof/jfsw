@@ -40,6 +40,8 @@
 		AB0FFB2E172B572700400B2B /* libengine.a in Frameworks */ = {isa = PBXBuildFile; fileRef = AB0FFACC172B54E100400B2B /* libengine.a */; };
 		AB0FFB33172B573C00400B2B /* libeditor.a in Frameworks */ = {isa = PBXBuildFile; fileRef = AB0FFACE172B54E100400B2B /* libeditor.a */; };
 		AB0FFB38172B575000400B2B /* libeditorsupp.a in Frameworks */ = {isa = PBXBuildFile; fileRef = AB0FFAD0172B54E100400B2B /* libeditorsupp.a */; };
+		AB1EE08230C6918A004248F1 /* UniformTypeIdentifiers.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AB1EE08130C6918A004248F1 /* UniformTypeIdentifiers.framework */; };
+		AB1EE08C30C69191004248F1 /* UniformTypeIdentifiers.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AB1EE08130C6918A004248F1 /* UniformTypeIdentifiers.framework */; };
 		AB21411C101D5B8F00E844AE /* AudioUnit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AB21411B101D5B8F00E844AE /* AudioUnit.framework */; };
 		AB4909DC1748658600C7A068 /* GameListSource.m in Sources */ = {isa = PBXBuildFile; fileRef = AB4909DB1748658600C7A068 /* GameListSource.m */; };
 		AB76E52E29509C4400B11DAF /* osdfuncs.c in Sources */ = {isa = PBXBuildFile; fileRef = AB76E52629509C4400B11DAF /* osdfuncs.c */; };
@@ -312,6 +314,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		AB1EE08130C6918A004248F1 /* UniformTypeIdentifiers.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UniformTypeIdentifiers.framework; path = System/Library/Frameworks/UniformTypeIdentifiers.framework; sourceTree = SDKROOT; };
 		AB2140A6101D567A00E844AE /* jfaudiolib.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = jfaudiolib.xcodeproj; path = ../jfaudiolib/jfaudiolib.xcodeproj; sourceTree = SOURCE_ROOT; };
 		AB21411B101D5B8F00E844AE /* AudioUnit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioUnit.framework; path = /System/Library/Frameworks/AudioUnit.framework; sourceTree = "<absolute>"; };
 		AB214357101EEFB200E844AE /* _config.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = _config.h; sourceTree = "<group>"; };
@@ -496,6 +499,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AB1EE08C30C69191004248F1 /* UniformTypeIdentifiers.framework in Frameworks */,
 				AB0FFB2E172B572700400B2B /* libengine.a in Frameworks */,
 				AB0FFB33172B573C00400B2B /* libeditor.a in Frameworks */,
 				AB0FFB38172B575000400B2B /* libeditorsupp.a in Frameworks */,
@@ -512,6 +516,7 @@
 				AB0FFB27172B56BD00400B2B /* libjfaudiolib.a in Frameworks */,
 				ABB4AC3E0C64C72C00F28920 /* SDL2.framework in Frameworks */,
 				ABB4AC400C64C73A00F28920 /* AppKit.framework in Frameworks */,
+				AB1EE08230C6918A004248F1 /* UniformTypeIdentifiers.framework in Frameworks */,
 				ABD91FA417375E9300394607 /* AudioToolbox.framework in Frameworks */,
 				AB21411C101D5B8F00E844AE /* AudioUnit.framework in Frameworks */,
 			);
@@ -545,6 +550,14 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		AB1EE08030C6918A004248F1 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				AB1EE08130C6918A004248F1 /* UniformTypeIdentifiers.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		ABB4AB250C64C36100F28920 = {
 			isa = PBXGroup;
 			children = (
@@ -556,6 +569,7 @@
 				AB81F9242590B62800306B8E /* Common.xcconfig */,
 				ABB4ABCE0C64C52900F28920 /* Products */,
 				ABB4AC410C64C74600F28920 /* Linked Frameworks */,
+				AB1EE08030C6918A004248F1 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -1245,7 +1259,7 @@
 					../jfbuild/include,
 					../jfaudiolib/include,
 				);
-				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
 				ONLY_ACTIVE_ARCH = YES;
 				WARNING_CFLAGS = (
 					"-W",
@@ -1281,7 +1295,7 @@
 					../jfbuild/include,
 					../jfaudiolib/include,
 				);
-				MACOSX_DEPLOYMENT_TARGET = 10.15;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
 				WARNING_CFLAGS = (
 					"-W",
 					"-Wall",

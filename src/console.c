@@ -195,7 +195,7 @@ BYTE CON_CommandCmp(const char *str1, const char *str2, int len)
             if (*cp1 != '#' && *cp2 != '#')
                 return(FALSE);
             else
-            if ( (*cp1 == '#' && !isdigit(*cp2)) || (*cp2 == '#' && !isdigit(*cp1)) )
+            if ( (*cp1 == '#' && !isdigit((unsigned char)*cp2)) || (*cp2 == '#' && !isdigit((unsigned char)*cp1)) )
                 return(FALSE);
             }
 

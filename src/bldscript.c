@@ -328,7 +328,7 @@ void ExtractFileBase (char *path, char *dest)
 	{
 		if (++length == 9)
 			Error ("Filename base of %s >8 chars",path);
-		*dest++ = toupper(*src++);
+		*dest++ = toupper((unsigned char)*src++);
 	}
 }
 

@@ -281,7 +281,7 @@ int cheatcmp(char *str1, char *str2, int len)
         {
         if (*cp1 != *cp2)
             {
-            if (! ((*cp1 == '#' && isdigit(*cp2)) || (*cp2 == '#' && isdigit(*cp1))) )
+            if (! ((*cp1 == '#' && isdigit((unsigned char)*cp2)) || (*cp2 == '#' && isdigit((unsigned char)*cp1))) )
                 return(-1);
             }
 

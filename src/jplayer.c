@@ -180,7 +180,7 @@ int minitext(int x,int y,char *t,char p,char sb)
 
     while(*t)
     {
-        *t = toupper(*t);
+        *t = toupper((unsigned char)*t);
         if(*t == 32) {x+=5;t++;continue;}
         else ac = *t - '!' + MINIFONT;
 
@@ -198,7 +198,7 @@ int minitextshade(int x,int y,char *t,char s,char p,char sb)
 
     while(*t)
     {
-        *t = toupper(*t);
+        *t = toupper((unsigned char)*t);
         if(*t == 32) {x+=5;t++;continue;}
         else ac = *t - '!' + MINIFONT;
 

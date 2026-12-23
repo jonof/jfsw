@@ -255,7 +255,7 @@ DisplayPanelNumber(PLAYERp pp, short xs, short ys, int number)
 
     for (ptr = buffer, x = xs; *ptr; ptr++, x += size)
         {
-        if (!isdigit(*ptr))
+        if (!isdigit((unsigned char)*ptr))
             {
             size = 0;
             continue;
@@ -282,7 +282,7 @@ DisplayMiniBarNumber(PLAYERp pp, short xs, short ys, int number)
 
     for (ptr = buffer, x = xs; *ptr; ptr++, x += size)
         {
-        if (!isdigit(*ptr))
+        if (!isdigit((unsigned char)*ptr))
             {
             size = 0;
             continue;

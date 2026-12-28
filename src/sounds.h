@@ -36,6 +36,8 @@ Prepared for public release: 03/28/2005 - Charlie Wiederhold, 3D Realms
 #ifndef _sounds_public_
 #define _sounds_public_
 
+extern BOOL FxInitialized;
+
 void SoundStartup( void );
 void SoundShutdown( void );
 void MusicStartup( void );

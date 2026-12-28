@@ -1573,7 +1573,8 @@ NewLevel(VOID)
 
     if (DemoPlaying)
         {
-        FX_SetVolume(0); // Shut the hell up while game is loading!
+        if (FxInitialized)
+            FX_SetVolume(0); // Shut the hell up while game is loading!
         InitLevel();
         InitRunLevel();
 
@@ -1598,7 +1599,8 @@ NewLevel(VOID)
         {
         DSPRINTF(ds,"Calling FX_SetVolume");
         MONO_PRINT(ds);
-        FX_SetVolume(0); // Shut the hell up while game is loading!
+        if (FxInitialized)
+            FX_SetVolume(0); // Shut the hell up while game is loading!
 
         DSPRINTF(ds,"Calling InitLevel");
         MONO_PRINT(ds);
@@ -3109,7 +3111,8 @@ VOID InitRunLevel(VOID)
 
     SetRedrawScreen(Player + myconnectindex);
 
-    FX_SetVolume(gs.SoundVolume); // Turn volume back up
+    if (FxInitialized)
+        FX_SetVolume(gs.SoundVolume); // Turn volume back up
     if (gs.Ambient)
         StartAmbientSound();
     }
@@ -3119,7 +3122,8 @@ RunLevel(VOID)
     {
     InitRunLevel();
 
-    FX_SetVolume(gs.SoundVolume);
+    if (FxInitialized)
+        FX_SetVolume(gs.SoundVolume);
     SetSongVolume(gs.MusicVolume);
 
     //waitforeverybody();
